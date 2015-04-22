@@ -337,7 +337,7 @@ public class EmlMessageViewFragment extends Fragment
                 return;
             }
 
-            ((ActionBarActivity) getActivity()).getSupportActionBar().setTitle(
+            ((Activity) getActivity()).getActionBar().setTitle(
                     data.getString(data.getColumnIndex(OpenableColumns.DISPLAY_NAME)));
         }
 

@@ -800,6 +800,12 @@ public class ConversationItemView extends View
         }
 
         if (mHeader.isLayoutValid()) {
+            // Paper clip icon.
+            mHeader.paperclip = null;
+
+            if (mHeader.conversation.hasAttachments) {
+                mHeader.paperclip = ATTACHMENT;
+            }
             pauseTimer(PERF_TAG_CALCULATE_TEXTS_BITMAPS);
             return;
         }

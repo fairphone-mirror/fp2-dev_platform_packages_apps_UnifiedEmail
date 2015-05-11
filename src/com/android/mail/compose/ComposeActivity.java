@@ -290,7 +290,7 @@ public class ComposeActivity extends ActionBarActivity
     }
 
     private final Rect mRect = new Rect();
-
+    private Context mContext = null;
     private ScrollView mScrollView;
     private RecipientEditTextView mTo;
     private RecipientEditTextView mCc;
@@ -516,6 +516,7 @@ public class ComposeActivity extends ActionBarActivity
         // of the app_name while still showing the app_name in recents.
         setTitle(R.string.compose_title);
         setContentView(R.layout.compose);
+        mContext = this;
         final ActionBar actionBar = getSupportActionBar();
         if (actionBar != null) {
             // Hide the app icon.
@@ -3758,8 +3759,18 @@ public class ComposeActivity extends ActionBarActivity
         mAttachmentsChanged = true;
         // If we are showing any attachments, make sure we have an upper
         // divider.
+        String msgId = mDraft.id + "";
+        updateMessageFlagAttachment(msgId);
         mQuotedTextView.setUpperDividerVisible(mAttachmentsView.getAttachments().size() > 0);
         updateSaveUi();
+    }
+
+    private int updateMessageFlagAttachment(String msgId) {
+        ContentResolver resolver = mContext.getContentResolver();
+        Uri uri = Uri.parse("content://com.android.email.provider/message/");
+        ContentValues values = new ContentValues();
+        values.put("flagAttachment", 0);
+        return resolver.update(uri, values, "_id=?", new String[] { msgId });
     }
 
     @Override

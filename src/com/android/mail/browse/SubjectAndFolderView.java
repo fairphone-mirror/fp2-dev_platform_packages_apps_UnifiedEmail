@@ -136,7 +136,7 @@ public class SubjectAndFolderView extends TextView implements FolderSpan.FolderS
 
         mFolderDisplayer.loadConversationFolders(conv, null /* ignoreFolder */,
                 -1 /* ignoreFolderType */);
-        mFolderDisplayer.constructFolderChips(sb);
+        //mFolderDisplayer.constructFolderChips(sb);
 
         final int end = sb.length();
         sb.setSpan(new ChangeLabelsSpan(callbacks), start, end, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);

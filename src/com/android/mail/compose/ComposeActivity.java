@@ -3759,10 +3759,12 @@ public class ComposeActivity extends ActionBarActivity
         mAttachmentsChanged = true;
         // If we are showing any attachments, make sure we have an upper
         // divider.
-        String msgId = mDraft.id + "";
-        updateMessageFlagAttachment(msgId);
-        mQuotedTextView.setUpperDividerVisible(mAttachmentsView.getAttachments().size() > 0);
-        updateSaveUi();
+        if(mDraft!= null) {
+           String msgId = mDraft.id + "";
+           updateMessageFlagAttachment(msgId);
+           mQuotedTextView.setUpperDividerVisible(mAttachmentsView.getAttachments().size() > 0);
+           updateSaveUi();
+        }
     }
 
     private int updateMessageFlagAttachment(String msgId) {

@@ -760,6 +760,7 @@
     <string name="preferences_signature_dialog_title">Signature</string>
     <!-- Settings screen, setting summary text when no signature set [CHAR LIMIT=100] -->
     <string name="preferences_signature_summary_not_set">Not set</string>
+    <string name="signature_default">Sent from my FairPhone</string>
 
     <!-- Notification action for replying to a message. [CHAR LIMIT=20] -->
     <string name="notification_action_reply">Reply</string>

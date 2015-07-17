@@ -282,7 +282,7 @@
     <string name="folder_shortcut_widget_label" msgid="6466292659577092915">"Folda ya barua pepe"</string>
     <string name="change_folders_selection_dialog_title" msgid="9174464298613273814">"Badilisha folda"</string>
     <string name="move_to_selection_dialog_title" msgid="4052506464467083621">"Hamisha hadi"</string>
-    <string name="search_hint" msgid="7060626585689391003">"Tafuta"</string>
+    <string name="search_hint" msgid="7060626585689391003">"Tafuta barua pepe"</string>
     <!-- no translation found for search_results_loaded (1784879343458807514) -->
     <skip />
     <string name="voice_search_not_supported" msgid="8493517060419469738">"Kipengee cha kutafuta kwa kutamka hakitumiki kwenye kifaa hiki"</string>

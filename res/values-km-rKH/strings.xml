@@ -282,7 +282,7 @@
     <string name="folder_shortcut_widget_label" msgid="6466292659577092915">"ថត​អ៊ីមែល"</string>
     <string name="change_folders_selection_dialog_title" msgid="9174464298613273814">"ប្ដូរ​ថត"</string>
     <string name="move_to_selection_dialog_title" msgid="4052506464467083621">"ផ្លាស់ទី​ទៅ"</string>
-    <string name="search_hint" msgid="7060626585689391003">"ស្វែងរក"</string>
+    <string name="search_hint" msgid="7060626585689391003">"ស្វែងរក​អ៊ីមែល"</string>
     <!-- no translation found for search_results_loaded (1784879343458807514) -->
     <skip />
     <string name="voice_search_not_supported" msgid="8493517060419469738">"ការ​ស្វែង​រក​​ជា​​សំឡេង​មិន​ត្រូវ​បាន​គាំទ្រ​នៅ​លើ​ឧបករណ៍​នេះ​ទេ។"</string>

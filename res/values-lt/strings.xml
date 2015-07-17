@@ -282,7 +282,7 @@
     <string name="folder_shortcut_widget_label" msgid="6466292659577092915">"El. pašto aplankas"</string>
     <string name="change_folders_selection_dialog_title" msgid="9174464298613273814">"Keisti aplankus"</string>
     <string name="move_to_selection_dialog_title" msgid="4052506464467083621">"Perkelti į"</string>
-    <string name="search_hint" msgid="7060626585689391003">"Paieška"</string>
+    <string name="search_hint" msgid="7060626585689391003">"Ieškoti el. pašte"</string>
     <!-- no translation found for search_results_loaded (1784879343458807514) -->
     <skip />
     <string name="voice_search_not_supported" msgid="8493517060419469738">"Šiame įrenginyje nepalaikoma Paieška balsu."</string>

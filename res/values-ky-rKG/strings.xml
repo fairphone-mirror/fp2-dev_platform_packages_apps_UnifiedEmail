@@ -264,8 +264,7 @@
     <string name="folder_shortcut_widget_label" msgid="6466292659577092915">"Электрондук почта папкасы"</string>
     <string name="change_folders_selection_dialog_title" msgid="9174464298613273814">"Папкаларды өзгөртүү"</string>
     <string name="move_to_selection_dialog_title" msgid="4052506464467083621">"Төмөнкүгө жылдыруу"</string>
-    <!-- no translation found for search_hint (7060626585689391003) -->
-    <skip />
+    <string name="search_hint" msgid="7060626585689391003">"Кат издөө"</string>
     <!-- no translation found for search_results_loaded (1784879343458807514) -->
     <skip />
     <!-- no translation found for voice_search_not_supported (8493517060419469738) -->
